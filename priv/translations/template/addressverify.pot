@@ -1,0 +1,559 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# NB: Consider using poEdit <http://poedit.sourceforge.net>
+#
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: addressverify/priv/templates/_addressverify_status.tpl:79
+msgid ""
+"Access"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:5
+msgid ""
+"Activate a dataset to start checking addresses"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:10
+msgid ""
+"Active dataset"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:98
+msgid ""
+"Add a website to issue its first key."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:73
+msgid ""
+"Add user and OAuth2 key"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:56
+msgid ""
+"Add website / consumer"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:38
+msgid ""
+"Address checks"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:8
+msgid ""
+"Address verification"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:2
+msgid ""
+"Address verification service"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:28
+msgid ""
+"Auto-refresh every 30 seconds"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:21
+msgid ""
+"Automatic updates"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:26
+msgid ""
+"Awaiting activation"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_delete.tpl:8
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:20
+#: addressverify/priv/templates/_dialog_addressverify_consumer_new.tpl:11
+msgid ""
+"Cancel"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:62
+msgid ""
+"Check outcomes"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:80
+msgid ""
+"Checks"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_key.tpl:15
+msgid ""
+"Close"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:71
+msgid ""
+"Connected websites"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:64
+msgid ""
+"Consumer created"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_key.tpl:9
+msgid ""
+"Copy key"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:40
+msgid ""
+"Corrections offered for review"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:119
+msgid ""
+"Could not change the consumer. Check your permissions and try again."
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:72
+msgid ""
+"Could not create the consumer. Please try again."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:71
+msgid ""
+"Counts are for today (UTC). Each website has its own user and key."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:14
+msgid ""
+"Coverage"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_new.tpl:4
+msgid ""
+"Create a separate user and OAuth2 key for a website that uses this "
+"address verification service."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_new.tpl:12
+msgid ""
+"Create consumer"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:46
+msgid ""
+"Daily checks"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:10
+msgid ""
+"Datasets and updates"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:93
+msgid ""
+"Delete"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_delete.tpl:9
+#: addressverify/src/addressverify.erl:77
+msgid ""
+"Delete consumer"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_delete.tpl:5
+msgid ""
+"Delete this consumer and revoke all its OAuth2 keys? Its dedicated user "
+"is also removed unless another OAuth2 app or key uses it."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:22
+#: addressverify/priv/templates/_addressverify_status.tpl:86
+msgid ""
+"Disabled"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:92
+msgid ""
+"Edit"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:10
+msgid ""
+"Enable access"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:86
+msgid ""
+"Enabled"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:68
+#: addressverify/src/addressverify.erl:93
+msgid ""
+"Enter a name of 1 to 128 characters."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:80
+msgid ""
+"Errors"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:15
+msgid ""
+"Generate a new key"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:18
+msgid ""
+"Generating a new key immediately revokes all existing keys for this "
+"consumer. Copy the new key to the client website after saving."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_key.tpl:12
+msgid ""
+"In the client’s address verification settings, enter this key and "
+"hostname"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:47
+msgid ""
+"Last 14 days (UTC)"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:79
+msgid ""
+"Last check"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:30
+msgid ""
+"Last successful update"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:14
+msgid ""
+"Leave unchanged"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:13
+msgid ""
+"Log out"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:7
+msgid ""
+"Main navigation"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:39
+#: addressverify/priv/templates/_addressverify_status.tpl:63
+#: addressverify/priv/templates/_addressverify_status.tpl:80
+msgid ""
+"Matches"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:87
+msgid ""
+"New OAuth2 key"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:33
+msgid ""
+"Next scheduled update"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:41
+msgid ""
+"No confident match"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:39
+msgid ""
+"No correction needed"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:11
+msgid ""
+"No dataset activated"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:86
+msgid ""
+"No key"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:31
+msgid ""
+"None yet"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:34
+msgid ""
+"Not scheduled"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:11
+msgid ""
+"OAuth2 clients"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:12
+#: addressverify/priv/templates/_dialog_addressverify_consumer_key.tpl:5
+msgid ""
+"OAuth2 key"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:59
+#: addressverify/src/addressverify.erl:70
+msgid ""
+"Only administrators can add consumers."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:4
+msgid ""
+"Ready to check"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:27
+msgid ""
+"Refresh now"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:16
+msgid ""
+"Revoke all keys"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:21
+msgid ""
+"Save"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_key.tpl:11
+msgid ""
+"Save this key securely. It is only shown here once."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:25
+msgid ""
+"Scheduled"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:66
+msgid ""
+"Service errors"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:23
+msgid ""
+"Service overview"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:8
+msgid ""
+"Service status"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:27
+msgid ""
+"Setup needed"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:12
+msgid ""
+"Site administration"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:40
+#: addressverify/priv/templates/_addressverify_status.tpl:64
+#: addressverify/priv/templates/_addressverify_status.tpl:80
+msgid ""
+"Suggestions"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_key.tpl:3
+msgid ""
+"The new user can check addresses. It has no administration permissions."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_delete.tpl:6
+msgid ""
+"This cannot be undone."
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:62
+msgid ""
+"Today (UTC)"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:38
+msgid ""
+"Today across all websites (UTC)"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:37
+msgid ""
+"Today’s activity"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:22
+msgid ""
+"US ADDRESS VERIFICATION"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:41
+#: addressverify/priv/templates/_addressverify_status.tpl:65
+msgid ""
+"Unconfirmed"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:23
+msgid ""
+"Up to date"
+msgstr ""
+""
+
+#: addressverify/src/addressverify.erl:75
+msgid ""
+"Update consumer"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:28
+msgid ""
+"Update overdue or failed"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:6
+msgid ""
+"Updated"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:24
+msgid ""
+"Updating"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:79
+msgid ""
+"Website"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_dialog_addressverify_consumer_edit.tpl:5
+#: addressverify/priv/templates/_dialog_addressverify_consumer_new.tpl:6
+msgid ""
+"Website / consumer name"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:9
+msgid ""
+"Websites"
+msgstr ""
+""
+
+#: addressverify/priv/templates/addressverify_dashboard.tpl:24
+msgid ""
+"ZIP+4 range checks and website activity"
+msgstr ""
+""
+
+#: addressverify/priv/templates/_addressverify_status.tpl:47
+msgid ""
+"total"
+msgstr ""
+""

@@ -1,0 +1,4 @@
+[
+    {home, [], controller_admin,
+        [{template, <<"addressverify_dashboard.tpl">>}, {acl_module, mod_admin_config}, seo_noindex]}
+].

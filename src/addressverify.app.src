@@ -1,0 +1,9 @@
+{application, addressverify, [
+    {description, "US address verification site"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {applications, [kernel, stdlib, zotonic_core]},
+    {env, []},
+    {modules, []},
+    {licenses, ["Apache-2.0"]}
+]}.
