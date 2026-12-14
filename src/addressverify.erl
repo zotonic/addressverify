@@ -18,8 +18,45 @@
 %% limitations under the License.
 
 -module(addressverify).
--moduledoc "Private address verification service. Administrators provision a separate
-OAuth2 account for each website. API accounts have only use.addressverify.".
+-moduledoc(#{
+    zotonic_keywords => [
+        "reference", "module", "site",
+        "site_administrator", "integrator", "configuration",
+        "api_and_integration", "oauth_2_0", "logging_and_monitoring"
+    ]
+}).
+-moduledoc("
+Run a private US address verification service for several websites sharing
+one ZIP+4 dataset. Each website has its own OAuth2 key and usage counters.
+`mod_address_verify` imports the data and matches addresses locally.
+ZIP-Codes.com supplies the data and receives no address queries.
+
+## Set up the service
+
+1. Install `addressverify` and `zotonic_mod_address_verify` under `apps_user`.
+   Use a dedicated PostgreSQL schema with `pg_trgm` available in `public`.
+2. The site ships disabled. Set `hostname`, `dbschema`, `admin_password` and
+   `{enabled, true}` in private site configuration. Serve it over HTTPS.
+3. Sign in as an administrator at `/`. Open **Datasets and updates**, import
+   the licensed state files and matching ZIP/city data, then activate the
+   release. Configure automatic downloads on the same page.
+4. Choose **Add user and OAuth2 key** for each calling website. Copy the
+   hostname and key into its `mod_address_verify_client` settings. Test the
+   saved connection before enabling checks. The key is shown only once.
+
+## Access and monitoring
+
+`m_addressverify_consumer` provisions accounts with `use.addressverify`.
+This grants access to the readiness and address checks in `m_addressverify`.
+The dataset module has separate permissions. Its admin page requires
+`use.mod_address_verify` and changes also require `use.mod_admin_config`.
+
+The administrator dashboard shows active coverage, update health and the
+last successful and next scheduled updates. It reports today’s outcomes
+per website and daily check totals for the last 14 days. Days start at
+midnight UTC. The usage table stores counts and the last check time per
+user and day, without addresses.
+").
 
 -mod_title("Address verification service").
 -mod_prio(100).

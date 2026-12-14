@@ -18,9 +18,72 @@
 %% limitations under the License.
 
 -module(m_addressverify).
--moduledoc "Service API for authenticated websites with use.addressverify.
-GET available tests access and dataset readiness. POST check accepts an address
-map and returns the address_verify result. Only daily counts are retained.".
+-moduledoc(#{
+    zotonic_keywords => [
+        "reference", "model", "backend_developer",
+        "integrator", "api_and_integration", "oauth_2_0",
+        "json", "logging_and_monitoring"
+    ]
+}).
+-moduledoc("
+Check a US address against the active release on the `addressverify` site.
+The service delegates matching to `m_address_verify:check/2`. A match
+confirms an address range. It cannot certify delivery to a particular unit.
+
+## Calling the service
+
+Both endpoints require an authenticated user with `use.addressverify`.
+Send `Authorization: Bearer <key>` over HTTPS from the calling server.
+Keep the key out of browser code.
+
+| Method | Path | Result |
+| --- | --- | --- |
+| GET | `/api/model/addressverify/get/available` | Whether the module is active and a dataset is available. |
+| POST | `/api/model/addressverify/post/check` | The range check result for a JSON address object. |
+
+Send the address directly as the POST body with `Content-Type: application/json`.
+Supply a ZIP code or both city and state. For example,
+
+```json
+{
+  \"street_1\": \"31 Kettle Crek Lane\",
+  \"street_2\": \"\",
+  \"city\": \"Monroe\",
+  \"state\": \"CT\",
+  \"postcode\": \"06468\",
+  \"country\": \"us\"
+}
+```
+
+Read the HTTP response’s outer `status` first. On success, `result` holds
+the boolean or check result. For example, a successful readiness check
+can return `{\"status\":\"ok\",\"result\":false}` before the first activation.
+
+For a check, inspect `result.status` and `result.can_apply`. A `matched`
+address needs no correction. For `suggested` with `can_apply` set to true,
+show `result.suggested` for review before saving it. Keep the address
+unchecked for `ambiguous`, `incomplete`, `not_found` or `unsupported_country`.
+See `m_address_verify` for the full result including dataset and warnings.
+
+## Erlang and templates
+
+The callback takes a binary-keyed address map inside the message payload.
+
+```erlang
+m_addressverify:m_post([<<\"check\">>], #{payload => Address}, Context).
+```
+
+This returns `{ok, Result}` or `{error, Reason}`. A denied call returns
+`eacces`. A lookup failure such as `unavailable` is a service error and
+does not establish that the submitted address is wrong.
+
+`m.addressverify.available` exposes readiness to authorized templates.
+Only administrators can read `m.addressverify.usage`. Its `checks`,
+`matches`, `suggestions`, `unresolved` and `errors` cover today in UTC.
+`total` and `days` cover 14 days including today. Each day has a `label`,
+`count` and chart `height` relative to the busiest day. Only authorized
+checks contribute to these counters. Readiness probes are excluded.
+").
 
 -behaviour(zotonic_model).
 -export([m_get/3, m_post/3]).

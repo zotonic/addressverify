@@ -19,9 +19,67 @@
 
 -module(m_addressverify_consumer).
 
--moduledoc "Administrator-only provisioning of a dedicated person, group membership and
-writable OAuth2 token. Consumers have only use/addressverify permission. Credentials
-are returned only on creation or rotation, never through a model read path.".
+-moduledoc(#{
+    zotonic_keywords => [
+        "reference", "model", "backend_developer",
+        "site_administrator", "identity_and_accounts", "authorization_and_access_control",
+        "oauth_2_0"
+    ]
+}).
+-moduledoc("
+Manage the websites that call the address verification service. Each
+consumer has a dedicated person resource, OAuth2 application and bearer
+token restricted to the group with `use.addressverify`. Use a separate
+consumer per website so that revoking one key leaves the others working.
+
+## Reading accounts
+
+The only model path is `m.addressverify_consumer.list`. It requires an
+administrator and returns accounts ordered by name. For example,
+
+```django
+{% for website in m.addressverify_consumer.list %}
+    <p>{{ website.description|escape }} · {{ website.checks|default:0 }}</p>
+{% endfor %}
+```
+
+Each row contains the OAuth2 application `id`, `user_id`, `description`,
+`is_enabled` and `has_key`. A disabled application can still have a key.
+`last_check` spans all days. The `checks`, `matches`, `suggestions` and
+`errors` counts are for today in UTC and may be undefined before the
+first check. Read paths never return credentials.
+
+## Server-side administration
+
+The dashboard uses the following Erlang functions. All require an
+administrator. Changes also require a context with write access.
+Pass the OAuth2 application ID wherever `AppId` appears.
+
+```erlang
+{ok, #{app_id := AppId, token := Token}} =
+    m_addressverify_consumer:create(<<\"Example website\">>, Context).
+```
+
+Transfer `Token` securely to the calling website. Only creation and
+rotation return a token. Never log the returned map.
+
+- `list(Context)` and `get(AppId, Context)` return `{ok, Rows}` and
+  `{ok, Row}` respectively. These maps have binary keys.
+- `create(Name, Context)` accepts a UTF-8 binary of 1–128 characters
+  after trimming. The result map uses `app_id`, `user_id`, `name` and `token`.
+- `update(AppId, Name, Enabled, Action, Context)` changes the name and
+  enabled flag. Use `keep` to preserve keys, `revoke` to invalidate all
+  keys or `rotate` to invalidate them and issue a replacement immediately.
+  Only `rotate` includes `token` in the returned `{ok, Consumer}`.
+- `delete(AppId, Context)` revokes the application and returns `ok`.
+  It removes the dedicated user only if no other application or token
+  uses it.
+
+Failures return `{error, Reason}`. Common reasons include `eacces`,
+`invalid_name` and `enoent` for an unknown consumer application.
+`install/1` is a site setup hook that creates the private content group,
+consumer group and ACL rules.
+").
 
 -behaviour(zotonic_model).
 

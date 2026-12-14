@@ -1,7 +1,8 @@
 # Address verification site
 
 Deploy this Zotonic website within your own infrastructure. Install
-`zotonic_mod_address_verify` alongside it under `apps_user`. The module owns
+[`zotonic_mod_address_verify`](https://github.com/zotonic/zotonic_mod_address_verify)
+alongside it under `apps_user`. The module owns
 the data, imports, scheduled downloads and matching algorithm. The website
 manages access and counts calls. No verification queries go to ZIP-Codes.com.
 
@@ -14,9 +15,12 @@ manages access and counts calls. No verification queries go to ZIP-Codes.com.
 2. Sign in as administrator at `/`. Under **Manage datasets and updates**, import
    licensed ZIP+4 ranges and their ZIP/city companion, then activate the release.
    Set up automatic downloads there. Check the last success and next run at `/`.
-3. Choose **Add user and OAuth2 key** once for each calling website. Copy the
-   hostname and key into that website’s address verification settings. The
-   key appears once. Test each connection before enabling checks.
+3. On each calling Zotonic website, install and enable
+   [`zotonic_mod_address_verify_client`](https://github.com/zotonic/zotonic_mod_address_verify_client).
+   On the verification site, choose **Add user and OAuth2 key** once per website.
+   The key appears only once. Copy it and the hostname into **System → Address
+   verification service** on the calling website. Test the connection before
+   enabling checks.
 4. **Edit** can rename a user, pause access, revoke keys or issue a replacement.
    Rotation invalidates the previous key immediately. Update the calling site
    and test again. **Delete** removes the OAuth2 application and its dedicated
